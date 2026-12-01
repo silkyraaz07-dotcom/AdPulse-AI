@@ -1,0 +1,91 @@
+{
+  "overall_score_pct": 86.36,
+  "total_checks": 22,
+  "passed_checks": 19,
+  "failed_checks": 3,
+  "guardrails": {
+    "unauthorized_tool_blocked": true,
+    "invalid_publisher_blocked": true
+  },
+  "results": [
+    {
+      "publisher": "Publisher A",
+      "checks": {
+        "anomaly_accuracy": true,
+        "root_cause_accuracy": true,
+        "tool_selection": true,
+        "publisher_accuracy": true,
+        "reliability": true,
+        "answer_relevance": true,
+        "numerical_grounding_screen": false
+      },
+      "score_pct": 85.71,
+      "latency_seconds": 9.99,
+      "total_tokens": 4902,
+      "actual_tools": [
+        "detect_anomaly",
+        "get_publisher_metrics",
+        "investigate_root_cause"
+      ],
+      "claims_requiring_review": [
+        "3.00",
+        "4.50",
+        "3.00",
+        "4.50",
+        "4.80",
+        "30,707.70",
+        "3.00",
+        "4.50"
+      ]
+    },
+    {
+      "publisher": "Publisher B",
+      "checks": {
+        "anomaly_accuracy": true,
+        "root_cause_accuracy": true,
+        "tool_selection": true,
+        "publisher_accuracy": true,
+        "reliability": true,
+        "answer_relevance": true,
+        "numerical_grounding_screen": false
+      },
+      "score_pct": 85.71,
+      "latency_seconds": 8.19,
+      "total_tokens": 4473,
+      "actual_tools": [
+        "detect_anomaly",
+        "get_publisher_metrics",
+        "investigate_root_cause"
+      ],
+      "claims_requiring_review": [
+        "31,476.40",
+        "3.00",
+        "3.00",
+        "3.00",
+        "31,476.40"
+      ]
+    },
+    {
+      "publisher": "Publisher C",
+      "checks": {
+        "anomaly_accuracy": true,
+        "tool_selection": true,
+        "publisher_accuracy": true,
+        "reliability": true,
+        "answer_relevance": true,
+        "numerical_grounding_screen": false
+      },
+      "score_pct": 83.33,
+      "latency_seconds": 6.28,
+      "total_tokens": 3982,
+      "actual_tools": [
+        "detect_anomaly",
+        "get_publisher_metrics"
+      ],
+      "claims_requiring_review": [
+        "1,266",
+        "3.00"
+      ]
+    }
+  ]
+}

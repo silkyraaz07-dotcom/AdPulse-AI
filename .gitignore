@@ -1,0 +1,10 @@
+.env
+.env.*
+.venv/
+.venv-1/
+__pycache__/
+*.pyc
+.DS_Store
+.streamlit/secrets.toml
+agent_traces.jsonl
+agent_backup.py
